@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.marcusviniiciusmv9_coder.twa",
+        "sha256_cert_fingerprints": ["DB:E5:51:41:A1:C4:51:F7:AC:80:83:DB:F1:6A:C6:B8:B4:A6:6E:F4:41:48:F8:09:BF:C2:BB:C8:A4:19:2E:A9"]
+      }
+    }]
