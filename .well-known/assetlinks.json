@@ -5,4 +5,12 @@
         "package_name": "io.github.marcusviniiciusmv9_coder.twa",
         "sha256_cert_fingerprints": ["DB:E5:51:41:A1:C4:51:F7:AC:80:83:DB:F1:6A:C6:B8:B4:A6:6E:F4:41:48:F8:09:BF:C2:BB:C8:A4:19:2E:A9"]
       }
+    },
+{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.marcusviniiciusmv9_coder.asciistudio",
+        "sha256_cert_fingerprints": ["AF:A1:F0:0E:52:8C:57:E8:A6:ED:EC:06:05:50:1C:4E:86:BA:18:0B:20:65:2A:02:F7:99:47:7F:6D:F8:70:70"]
+      }
     }]
